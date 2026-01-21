@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual environment
+venv/
+myenv/
+.env
+
+# Django
+media/
+staticfiles/
+
+# Node / Tailwind
+node_modules/
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
